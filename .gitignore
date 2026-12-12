@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache & pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter & OS clutter
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
